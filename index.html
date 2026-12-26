@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Pablo — Software Engineer & Consultant</title>
+	<meta name="description"
+		content="Pablo — Software Engineer & Consultant. I help businesses grow online.">
+	<link rel="icon"
+		href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%277%27%20fill%3D%27%232563EB%27%2F%3E%3Ctext%20x%3D%2716%27%20y%3D%2722.5%27%20font-family%3D%27-apple-system%2CSegoe%20UI%2CRoboto%2CHelvetica%2CArial%2Csans-serif%27%20font-size%3D%2719%27%20font-weight%3D%27700%27%20fill%3D%27%23ffffff%27%20text-anchor%3D%27middle%27%3EJ%3C%2Ftext%3E%3C%2Fsvg%3E">
+	<style>
+		@font-face {
+			font-family: 'Inter';
+			font-style: normal;
+			font-weight: 300 700;
+			font-display: swap;
+			src: url('./assets/fonts/inter-latin.woff2') format('woff2');
+		}
+
+		@font-face {
+			font-family: 'JetBrains Mono';
+			font-style: normal;
+			font-weight: 400 700;
+			font-display: swap;
+			src: url('./assets/fonts/jetbrains-mono-latin.woff2') format('woff2');
+		}
+
+		/*# sourceURL=animfolio-fonts-local-inline-css */
+	</style>
+	<link rel="stylesheet" href="./assets/css/animfolio-base.css">
+	<link rel="stylesheet" href="./assets/css/animfolio-animations.css">
+	<link rel="stylesheet" href="./assets/css/animfolio-nav.css">
+	<link rel="stylesheet" href="./assets/css/animfolio-contact.css">
+	<link rel="stylesheet" href="./assets/css/animfolio-gallery.css">
+	<link rel="stylesheet" href="./assets/css/animfolio-qr.css">
+	<link rel="stylesheet" href="./assets/css/animfolio-print.css" media="print">
+	<link rel="stylesheet" href="./assets/css/format.css">
+	<style id="animfolio-theme-vars">
+		.animfolio-container {
+			--animfolio-accent: #2563EB !important;
+			--animfolio-accent-hover: #1b59e1 !important;
+			--animfolio-accent-light: rgba(37, 99, 235, 0.1) !important;
+			--animfolio-accent-subtle: rgba(37, 99, 235, 0.12) !important;
+			--animfolio-accent-shadow: rgba(37, 99, 235, 0.3) !important;
+			--animfolio-accent-glow: rgba(37, 99, 235, 0.5) !important;
+			--animfolio-secondary: #D97706 !important;
+			--animfolio-secondary-hover: #cf6d00 !important;
+			--animfolio-secondary-light: rgba(217, 119, 6, 0.1) !important;
+			--animfolio-on-accent: #ffffff !important;
+			--animfolio-on-secondary: #14110f !important;
+			--animfolio-bg: #0f172a;
+			--animfolio-bg-secondary: #f8fafc;
+			--animfolio-bg-tertiary: #1e1e1e;
+			--animfolio-text: #f1f5f9;
+			--animfolio-text-secondary: #a0a0a0;
+			--animfolio-text-muted: #8a8a8a;
+			--animfolio-border: rgba(255, 255, 255, 0.1);
+			--animfolio-border-strong: rgba(255, 255, 255, 0.2);
+			--animfolio-surface: #1a1a1a;
+			--animfolio-surface-hover: #222222;
+			--animfolio-overlay: rgba(0, 0, 0, 0.75);
+			--animfolio-success: #22c55e;
+			--animfolio-warning: #f59e0b;
+			--animfolio-error: #ef4444;
+			--animfolio-info: #3b82f6;
+			--animfolio-font-heading: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+			--animfolio-font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+			--animfolio-font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+			--animfolio-font-size-base: 16px;
+			--animfolio-font-size-h1: clamp(2.5rem, 5vw, 4rem);
+			--animfolio-font-size-h2: clamp(1.75rem, 3.5vw, 2.5rem);
+			--animfolio-font-size-h3: 1.5rem;
+			--animfolio-font-size-h4: 1.25rem;
+			--animfolio-font-weight-bold: 700;
+			--animfolio-font-weight-medium: 500;
+			--animfolio-line-height: 1.6;
+			--animfolio-letter-spacing: 0em;
+			--animfolio-container-width: 1200px;
+			--animfolio-section-spacing: 100px;
+			--animfolio-radius: 12px;
+			--animfolio-radius-sm: 6px;
+			--animfolio-radius-lg: 16px;
+			--animfolio-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.1);
+			--animfolio-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+			--animfolio-shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.2);
+			--animfolio-shadow-xl: 0 20px 50px rgba(0, 0, 0, 0.3);
+			--animfolio-duration: 0.6s;
+			--animfolio-delay: 0s;
+			--animfolio-easing: cubic-bezier(0.4, 0, 0.2, 1);
+			--animfolio-easing-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+			--animfolio-stagger: 0.1s;
+			--animfolio-transition-fast: 150ms ease;
+			--animfolio-transition-normal: 300ms ease;
+			--animfolio-transition-slow: 500ms ease;
+			--animfolio-z-base: 1;
+			--animfolio-z-dropdown: 100;
+			--animfolio-z-sticky: 200;
+			--animfolio-z-nav: 300;
+			--animfolio-z-modal: 400;
+			--animfolio-z-lightbox: 500;
+			--animfolio-z-tooltip: 600;
+			--animfolio-z-cursor: 700;
+		}
+
+		.animfolio-container--light,
+		.animfolio-container[data-animfolio-scheme="light"] {
+			--animfolio-bg: #ffffff;
+			--animfolio-bg-secondary: #f5f5f5;
+			--animfolio-bg-tertiary: #ebebeb;
+			--animfolio-text: #0f172a;
+			--animfolio-text-secondary: #555555;
+			--animfolio-text-muted: #767676;
+			--animfolio-border: rgba(0, 0, 0, 0.1);
+			--animfolio-border-strong: rgba(0, 0, 0, 0.2);
+			--animfolio-surface: #ffffff;
+			--animfolio-surface-hover: #f9f9f9;
+			--animfolio-overlay: rgba(0, 0, 0, 0.5);
+			--animfolio-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+			--animfolio-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+			--animfolio-shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.1);
+			--animfolio-shadow-xl: 0 20px 50px rgba(0, 0, 0, 0.15);
+			--animfolio-accent-light: rgba(37, 99, 235, 0.08) !important;
+			--animfolio-accent-subtle: rgba(37, 99, 235, 0.05) !important;
+			--animfolio-accent-shadow: rgba(37, 99, 235, 0.2) !important;
+			--animfolio-accent-glow: rgba(37, 99, 235, 0.15) !important;
+			--animfolio-on-accent: #ffffff !important;
+			--animfolio-on-secondary: #14110f !important;
+		}
+
+		@media (prefers-color-scheme: light) {
+			.animfolio-container--auto {
+				--animfolio-bg: #ffffff;
+				--animfolio-bg-secondary: #f5f5f5;
+				--animfolio-bg-tertiary: #ebebeb;
+				--animfolio-text: #0f172a;
+				--animfolio-text-secondary: #555555;
+				--animfolio-text-muted: #767676;
+				--animfolio-border: rgba(0, 0, 0, 0.1);
+				--animfolio-border-strong: rgba(0, 0, 0, 0.2);
+				--animfolio-surface: #ffffff;
+				--animfolio-surface-hover: #f9f9f9;
+				--animfolio-overlay: rgba(0, 0, 0, 0.5);
+				--animfolio-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+				--animfolio-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+				--animfolio-shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.1);
+				--animfolio-shadow-xl: 0 20px 50px rgba(0, 0, 0, 0.15);
+				--animfolio-accent-light: rgba(37, 99, 235, 0.08) !important;
+				--animfolio-accent-subtle: rgba(37, 99, 235, 0.05) !important;
+				--animfolio-accent-shadow: rgba(37, 99, 235, 0.2) !important;
+				--animfolio-accent-glow: rgba(37, 99, 235, 0.15) !important;
+				--animfolio-on-accent: #ffffff !important;
+				--animfolio-on-secondary: #14110f !important;
+			}
+		}
+
+		.animfolio-container *,
+		.animfolio-container *::before,
+		.animfolio-container *::after {
+			box-sizing: border-box
+		}
+
+		html {
+			scroll-behavior: smooth;
+			-webkit-font-smoothing: antialiased;
+			-moz-osx-font-smoothing: grayscale
+		}
+
+		body {
+			margin: 0;
+			padding: 0;
+			background: #ffffff;
+			color: #0f172a;
+			font-family: var(--animfolio-font-body, 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif);
+			font-size: var(--animfolio-font-size-base, 16px);
+			line-height: var(--animfolio-line-height, 1.6);
+			overflow-x: hidden
+		}
+
+		body.admin-bar {
+			padding-top: 32px
+		}
+
+		body.admin-bar .animfolio-nav--sticky {
+			top: 32px
+		}
+
+		@media screen and (max-width:782px) {
+			body.admin-bar {
+				padding-top: 46px
+			}
+
+			body.admin-bar .animfolio-nav--sticky {
+				top: 46px
+			}
+		}
+
+		.wp-site-blocks,
+		.entry-content,
+		.page-content,
+		.post-content {
+			all: unset;
+			display: block
+		}
+
+		/*# sourceURL=animfolio-base-inline-css */
+	</style>
+	<script>
+		document.documentElement.className += " animfolio-js"; (function () {function r() {if (window.animfolio && window.animfolio._initialized) {return;} var e = document.querySelectorAll("[data-animfolio-animate]:not(.animfolio-visible),.animfolio-stagger__item:not(.animfolio-visible)"); for (var i = 0; i < e.length; i++) {e[i].classList.add("animfolio-visible");} } if (document.readyState === "complete") {setTimeout(r, 1500);} else {window.addEventListener("load", function () {setTimeout(r, 1500);});} setTimeout(r, 4000);})();
+		//# sourceURL=animfolio-failsafe-js-after
+	</script>
+</head>
+
+<body>
+	<script>window.ANIMFOLIO_CONTACT_EMAIL = "pablodanielterri@outlook.com";</script>
+	<div class="animfolio-container animfolio-container--light animfolio-container--format-03 animfolio-container--one-page"
+		data-animfolio-scheme="light" data-animfolio-format="format-03-freelancer" data-animfolio-intensity="medium"><a
+			href="#hero" class="animfolio-skip-link">Skip to main content</a>
+		<nav class="animfolio-nav animfolio-nav--horizontal animfolio-nav--sticky" role="navigation"
+			aria-label="Portfolio navigation"><a href="#hero" class="animfolio-nav__logo">Pablo Daniel
+				Mazurkiewicz</a><button class="animfolio-nav__toggle" aria-expanded="false"
+				aria-controls="animfolio-nav-menu" aria-label="Toggle navigation"><span
+					class="animfolio-nav__toggle-bar" aria-hidden="true"></span><span class="animfolio-nav__toggle-bar"
+					aria-hidden="true"></span><span class="animfolio-nav__toggle-bar"
+					aria-hidden="true"></span></button>
+			<ul class="animfolio-nav__list" id="animfolio-nav-menu">
+				<li class="animfolio-nav__item"><a href="#hero" class="animfolio-nav__link"
+						data-animfolio-section="hero">Home</a></li>
+				<li class="animfolio-nav__item"><a href="#about" class="animfolio-nav__link"
+						data-animfolio-section="about">About</a></li>
+				<li class="animfolio-nav__item"><a href="#services" class="animfolio-nav__link"
+						data-animfolio-section="services">Services</a></li>
+				<li class="animfolio-nav__item"><a href="#projects" class="animfolio-nav__link"
+						data-animfolio-section="projects">Projects</a></li>
+				<li class="animfolio-nav__item"><a href="#stats" class="animfolio-nav__link"
+						data-animfolio-section="stats">Stats</a></li>
+				<li class="animfolio-nav__item"><a href="#skills" class="animfolio-nav__link"
+						data-animfolio-section="skills">Skills</a></li>
+				<li class="animfolio-nav__item"><a href="#contact" class="animfolio-nav__link"
+						data-animfolio-section="contact">Contact</a></li>
+			</ul><button class="animfolio-theme-toggle" aria-label="Toggle dark mode"><span
+					class="animfolio-theme-toggle__icon animfolio-theme-toggle__icon--sun" aria-hidden="true"><svg
+						width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+						stroke-linecap="round" stroke-linejoin="round">
+						<circle cx="12" cy="12" r="5"></circle>
+						<line x1="12" y1="1" x2="12" y2="3"></line>
+						<line x1="12" y1="21" x2="12" y2="23"></line>
+						<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+						<line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+						<line x1="1" y1="12" x2="3" y2="12"></line>
+						<line x1="21" y1="12" x2="23" y2="12"></line>
+						<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+						<line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+					</svg></span><span class="animfolio-theme-toggle__icon animfolio-theme-toggle__icon--moon"
+					aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+						stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+					</svg></span></button>
+		</nav>
+		<section id="hero" class="animfolio-section animfolio-section--hero animfolio-section--align-center"
+			data-animfolio-section="hero">
+			<div class="animfolio-inner">
+				<div class="animfolio-hero">
+					<div class="animfolio-hero__content">
+
+						<h1 class="animfolio-hero__name" data-animfolio-animate="fade-up">Pablo Daniel Mazurkiewicz</h1>
+
+						<h2 class="animfolio-hero__title" data-animfolio-animate="fade-up" data-animfolio-delay="0.1">
+							Software | Cross-Platform | Backend | AI - Powered</h2>
+
+						<div class="animfolio-hero__subtitle animfolio-hero__typed"
+							data-animfolio-typed="[&quot;I help businesses grow online.&quot;,&quot;I deliver results, not just deliverables.&quot;,&quot;Available for your next project.&quot;]"
+							data-animfolio-animate="fade-up" data-animfolio-delay="0.2">I help businesses grow online.
+						</div>
+
+						<div class="animfolio-hero__cta" data-animfolio-animate="fade-up" data-animfolio-delay="0.3">
+							<a href="#projects"
+								class="animfolio-button animfolio-button--primary animfolio-hero__cta-primary">
+								View My Work </a>
+							<a href="#contact"
+								class="animfolio-button animfolio-button--secondary animfolio-hero__cta-secondary">
+								Get In Touch </a>
+						</div>
+
+					</div>
+				</div>
+			</div><!-- .animfolio-inner -->
+		</section>
+		<section id="about" class="animfolio-section animfolio-section--about animfolio-section--align-center"
+			data-animfolio-section="about">
+			<div class="animfolio-inner">
+				<div class="animfolio-section__header">
+					<h2 class="animfolio-section__title">About Me</h2>
+				</div>
+				<div class="animfolio-about" data-animfolio-animate="fade-up">
+					<div class="animfolio-about__bio">I'm PABLO, a seasoned Software Developer with over 20 years of experience in the software industry, specializing in web, mobile, desktop, and backend development.
+
+						Throughout my career, I've worked with a wide range of technologies, from foundational programming languages and legacy systems to modern frameworks and development tools.
+						My experience covers both frontend and backend development, building scalable applications, integrating APIs, and delivering reliable software solutions.
+
+						As Artificial Intelligence continues to transform the software industry, I've also expanded my focus toward AI-related technologies and projects. My interests and experience include AI training, data annotation, model evaluation, AI response assessment, and software engineering tasks that help improve the quality, accuracy, and performance of AI systems.
+
+						I believe that being a professional engineer means more than simply writing code. It means understanding clients' requirements, identifying the right technical approach, solving complex problems, and delivering high-quality results.
+
+						Having worked on numerous projects in small, agile teams, I'm comfortable adapting to different technologies, collaborating with diverse teams, and taking responsibility for projects from concept to completion.
+
+						I'm now excited to bring my extensive software development background and growing AI expertise to clients and companies around the world.
+
+						Whether you need an experienced developer to build your next product or a technical professional to contribute to AI-related projects, I'm ready to help bring your ideas to life.
+
+						Let's grow together!
+					</div>
+					<div class="animfolio-about__fun-facts animfolio-stagger" data-animfolio-stagger="0.1">
+						<div class="animfolio-about__fun-fact animfolio-stagger__item">
+							I work from a different coffee shop every week </div>
+						<div class="animfolio-about__fun-fact animfolio-stagger__item">
+							My best client relationship started as a cold email </div>
+						<div class="animfolio-about__fun-fact animfolio-stagger__item">
+							I've never missed a deadline (knock on wood) </div>
+						<div class="animfolio-about__fun-fact animfolio-stagger__item">
+							I name all my test servers after pizza toppings </div>
+						<div class="animfolio-about__fun-fact animfolio-stagger__item">
+							80+ projects shipped, zero ghosting </div>
+					</div>
+				</div>
+			</div><!-- .animfolio-inner -->
+		</section>
+		<section id="services" class="animfolio-section animfolio-section--services animfolio-section--align-center"
+			data-animfolio-section="services">
+			<div class="animfolio-inner">
+				<div class="animfolio-section__header">
+					<h2 class="animfolio-section__title">Services</h2>
+				</div>
+				<div class="animfolio-services__grid animfolio-stagger" data-animfolio-stagger="0.1"
+					data-animfolio-animate="fade-up">
+					<div class="animfolio-service-card animfolio-stagger__item">
+						<div class="animfolio-service-card__icon">
+							<img src="assets/images/ser_web.jpg" alt="Web and Application Development">
+						</div>
+						<h3 class="animfolio-service-card__title">Web Development</h3>
+						<p class="animfolio-service-card__body">Design and develop modern, scalable websites and web applications tailored to your business needs. From custom platforms and enterprise solutions to eCommerce systems and content management, we deliver reliable digital experiences.</p>
+					</div>
+					<div class="animfolio-service-card animfolio-stagger__item">
+						<div class="animfolio-service-card__icon">
+							<img src="assets/images/ser_mob.jpg" alt="Mobile Application Development">
+						</div>
+						<h3 class="animfolio-service-card__title">Mobile Application Development</h3>
+						<p class="animfolio-service-card__body">Build high-performance mobile applications for iOS and Android, from concept and UI implementation to API integration, deployment, and maintenance. Deliver seamless experiences across different mobile platforms.</p>						
+					</div>
+					<div class="animfolio-service-card animfolio-stagger__item">
+						<div class="animfolio-service-card__icon">
+							<img src="assets/images/ser_des.jpg" alt="Desktop Application Development">
+						</div>
+						<h3 class="animfolio-service-card__title">Desktop Application Developmentt</h3>
+						<p class="animfolio-service-card__body">Develop customized desktop software to streamline workflows, automate business processes, and address specific operational requirements. Build practical solutions that integrate with existing systems and business infrastructure.</p>
+					</div>
+					<div class="animfolio-service-card animfolio-stagger__item">
+						<div class="animfolio-service-card__icon">
+							<img src="assets/images/ser_back.jpg" alt="Backend & Cloud Engineering">
+						</div>
+						<h3 class="animfolio-service-card__title">Backend & Cloud Engineering</h3>
+						<p class="animfolio-service-card__body">Architect and implement secure, scalable backend systems, APIs, database solutions, and cloud infrastructure. Build robust server-side architectures that support complex business operations and growing applications.</p>
+					</div>
+					<div class="animfolio-service-card animfolio-stagger__item">
+						<div class="animfolio-service-card__icon">
+							<img src="assets/images/ser_ai.jpg" alt="Backend & Cloud Engineering">
+						</div>
+						<h3 class="animfolio-service-card__title">AI Engineering & Intelligent Solutions</h3>
+						<p class="animfolio-service-card__body">Integrate AI capabilities into business applications and develop intelligent software solutions. Support AI-driven workflows, LLM integrations, data processing, model evaluation, and AI training initiatives.</p>
+					</div>
+				</div>
+			</div><!-- .animfolio-inner -->
+		</section>
+		<section id="projects" class="animfolio-section animfolio-section--projects animfolio-section--align-center"
+			data-animfolio-section="projects">
+			<div class="animfolio-inner">
+				<div class="animfolio-section__header">
+					<h2 class="animfolio-section__title">Featured Projects</h2>
+				</div>
+				<div class="animfolio-grid animfolio-grid--2 animfolio-f03-projects animfolio-stagger" data-animfolio-stagger="0.15">
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-4.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Mobile App - Task & Meal Planner</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A cross-platform mobile application designed to simplify daily task management and meal planning. Developed with React Native and integrated with Firebase for cloud-based data management.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">React Native</span>
+								<span class="animfolio-card__tag">Firebase integration</span>
+								<span class="animfolio-card__tag">User-friendly task and meal planning experience</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="https://play.google.com/store/apps/details?id=com.scott_todo_meal_app" target="_blank" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-2.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Mobile App - SpinXO – Username & ID Generator</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A mobile application that generates creative, unique usernames and personalized digital handles. Built with React Native and Firebase to deliver an intuitive and responsive user experience.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">React Native</span>
+								<span class="animfolio-card__tag">Firebase integration</span>
+								<span class="animfolio-card__tag">Cross-platform mobile application development</span>
+								<span class="animfolio-card__tag">Unique username and ID generation</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="https://www.spinxo.com/" target="_blank" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-3.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Mobile App - Barcode & QR Code Scanner</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A native Android application designed for fast and convenient barcode and QR code scanning. Developed with Kotlin, integrated with Firebase services and Google AdMob for application monetization.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">Kotlin</span>
+								<span class="animfolio-card__tag">Firebase integration</span>
+								<span class="animfolio-card__tag">Camera and barcode scanning</span>
+								<span class="animfolio-card__tag">Google AdMob advertising integration</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="https://play.google.com/store/apps/details?id=com.active.qrcode" target="_blank" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-5.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Mobile App - Moodle – Learning Management</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A cross-platform educational mobile application providing convenient access to Moodle's learning management platform. Developed with React Native to bring online courses and learning resources to mobile devices.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">React Native</span>
+								<span class="animfolio-card__tag">Cross-platform mobile application development</span>
+								<span class="animfolio-card__tag">Moodle LMS integration</span>
+								<span class="animfolio-card__tag">Course and learning content access</span>
+								<span class="animfolio-card__tag">Mobile-friendly learning experience</span>
+								<span class="animfolio-card__tag">API-based communication with Moodle</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="https://apps.apple.com/nz/app/osborne-training/id1481465597" target="_blank" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-14.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Mobile App - Smash Fitness – Fitness & Workout Management Platform</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A cross-platform fitness application designed to help users manage workout routines, fitness activities, and training programs. Developed with Flutter and a Laravel-powered backend administration panel, deployed on AWS EC2 infrastructure.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">Flutter & Dart</span>
+								<span class="animfolio-card__tag">Laravel & PHP</span>
+								<span class="animfolio-card__tag">REST APIs</span>
+								<span class="animfolio-card__tag">MySQL</span>
+								<span class="animfolio-card__tag">AWS EC2</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="#" target="" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-6.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Zilionixx – Blockchain Website & Web Platform</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A modern blockchain-focused website designed to present digital asset solutions, blockchain technology, and related platform services. Developed with React.js, featuring a responsive user interface and modular frontend architecture.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">React.js</span>
+								<span class="animfolio-card__tag">JavaScript & HTML5/CSS3</span>
+								<span class="animfolio-card__tag">REST API Integration</span>
+								<span class="animfolio-card__tag">Responsive Web Design</span>
+								<span class="animfolio-card__tag">Blockchain Web Development</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="#" target="" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-10.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Fluffie – Cosmetics E-commerce Platform</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A modern e-commerce platform specializing in cosmetics and beauty products, designed to deliver a seamless online shopping experience. Developed with Next.js for the frontend and Python Django for backend services, providing a scalable architecture for product and store management.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">Next.js</span>
+								<span class="animfolio-card__tag">Python & Django</span>
+								<span class="animfolio-card__tag">REST API Integration</span>
+								<span class="animfolio-card__tag">E-commerce Development</span>
+								<span class="animfolio-card__tag">Responsive Web Design</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="https://fluffieapp.netlify.app/" target="_blank" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-7.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Book Ad Creator – Template-Based Design & PDF Generation Platform</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A web-based platform designed to create professional book advertisements using customizable templates and automated document generation. Developed with Laravel, featuring HTML-to-PDF conversion and dynamic template management to streamline the creation and export of marketing materials.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">Laravel</span>
+								<span class="animfolio-card__tag">HTML5 & CSS3</span>
+								<span class="animfolio-card__tag">HTML-to-PDF Conversion</span>
+								<span class="animfolio-card__tag">Dynamic Template Management</span>
+								<span class="animfolio-card__tag">MySQL</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="https://dev.booksonix.co.uk/branchtest1/application/users/logon" target="_blank" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-8.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Furniture & Home Living – E-commerce Platform</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A full-featured e-commerce platform specializing in furniture, home furnishings, and household equipment, designed to provide a convenient online shopping experience. Developed with Laravel and MySQL, featuring product catalog management, inventory handling, and comprehensive e-commerce functionality.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">Laravel</span>
+								<span class="animfolio-card__tag">MySQL</span>
+								<span class="animfolio-card__tag">E-commerce Development</span>
+								<span class="animfolio-card__tag">REST API Integration</span>
+								<span class="animfolio-card__tag">Inventory & Catalog Management</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="https://www.livefeather.com/" target="_blank" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-11.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Health Coach Management – Web & Mobile Application</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A cross-platform health coaching management application designed to help coaches organize client information, manage coaching activities, and streamline daily operations. Developed with Ionic and Angular, providing a responsive and consistent experience across web and mobile platforms.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">Ionic & Angular</span>
+								<span class="animfolio-card__tag">TypeScript</span>
+								<span class="animfolio-card__tag">REST API Integration</span>
+								<span class="animfolio-card__tag">Dashboard & Management Interfaces</span>
+								<span class="animfolio-card__tag">TypeScript</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="#" target="" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-12.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">CAD Exchanger – 3D CAD Model Visualization Platform</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">A desktop application designed to load, process, and visualize complex 3D CAD models using CAD Exchanger technology. Developed with Blazor and MudBlazor, React, and Node.js, integrating the CAD Exchanger Node.js module to support 3D model loading and interactive visualization.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">MudBlazor</span>
+								<span class="animfolio-card__tag">React module</span>
+								<span class="animfolio-card__tag">CAD Exchanger SDK</span>
+								<span class="animfolio-card__tag">C# & JavaScript</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="#" target="" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+
+					<article
+						class="animfolio-project animfolio-f03-project-card animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<div class="animfolio-f03-project-card__chrome">
+							<span class="animfolio-f03-project-card__dots" aria-hidden="true">
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+								<span class="animfolio-f03-project-card__dot"></span>
+							</span>
+						</div>
+						<div class="animfolio-f03-project-card__media">
+							<img src="./assets/images/work-13.png" alt="Artisan Coffee Co. Website"
+								class="animfolio-project__image animfolio-f03-project-card__image" width="600"
+								height="400" loading="lazy" decoding="async">
+
+						</div>
+
+						<div class="animfolio-f03-project-card__body">
+							<h3 class="animfolio-project__title animfolio-card__title animfolio-f03-project-card__title">Prof Bot – AI-Powered Document Analysis & Term Extraction Platform</h3>
+							<p class="animfolio-project__description animfolio-f03-project-card__result">An AI-powered application designed to extract, identify, and analyze key terms and relevant information from PDF documents and text content. Developed with React.js frontend and a Python Flask backend, integrating AI models to automate document processing and intelligent term extraction.</p>
+							<div class="animfolio-project__stack animfolio-card__tags animfolio-f03-project-card__tags">
+								<span class="animfolio-card__tag">React.js</span>
+								<span class="animfolio-card__tag">Python & Flask</span>
+								<span class="animfolio-card__tag">AI Model Integration</span>
+								<span class="animfolio-card__tag">PDF Processing</span>
+								<span class="animfolio-card__tag">Natural Language Processing (NLP)</span>
+							</div>
+
+							<div
+								class="animfolio-project__links animfolio-card__footer animfolio-f03-project-card__links">
+								<a href="http://54.241.242.41/" target="_blank" rel="noopener noreferrer" class="animfolio-button animfolio-button--primary"> View Case Study </a>
+							</div>
+
+						</div>
+					</article>
+					
+				</div>
+
+				<div class="animfolio-f03-badges" data-animfolio-animate="fade-up">
+					<span class="animfolio-f03-badge">
+						<span class="animfolio-f03-badge__icon" aria-hidden="true">
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+								stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+								<polyline points="20 6 9 17 4 12"></polyline>
+							</svg>
+						</span>
+						100% On-Time Delivery </span>
+					<span class="animfolio-f03-badge">
+						<span class="animfolio-f03-badge__icon" aria-hidden="true">
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+								stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+								<polyline points="20 6 9 17 4 12"></polyline>
+							</svg>
+						</span>
+						5.0 Average Client Rating </span>
+					<span class="animfolio-f03-badge">
+						<span class="animfolio-f03-badge__icon" aria-hidden="true">
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+								stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+								<polyline points="20 6 9 17 4 12"></polyline>
+							</svg>
+						</span>
+						50+ Projects Shipped </span>
+				</div>
+			</div><!-- .animfolio-inner -->
+		</section>
+		<section id="stats" class="animfolio-section animfolio-section--stats animfolio-section--align-center"
+			data-animfolio-section="stats">
+			<div class="animfolio-inner">
+				<div class="animfolio-section__header">
+					<h2 class="animfolio-section__title">By the Numbers</h2>
+				</div>
+				<div class="animfolio-stats animfolio-stagger" data-animfolio-stagger="0.15">
+					<div class="animfolio-stat animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<span class="animfolio-stat__number" data-animfolio-counter="80" data-animfolio-decimals="0"
+							data-animfolio-suffix="+" data-animfolio-prefix="">80+</span>
+						<span class="animfolio-stat__label">Projects Completed</span>
+					</div>
+					<div class="animfolio-stat animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<span class="animfolio-stat__number" data-animfolio-counter="50" data-animfolio-decimals="0"
+							data-animfolio-suffix="+" data-animfolio-prefix="">50+</span>
+						<span class="animfolio-stat__label">Happy Clients</span>
+					</div>
+					<div class="animfolio-stat animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<span class="animfolio-stat__number" data-animfolio-counter="98" data-animfolio-decimals="0"
+							data-animfolio-suffix="%" data-animfolio-prefix="">98%</span>
+						<span class="animfolio-stat__label">Client Satisfaction</span>
+					</div>
+					<div class="animfolio-stat animfolio-card animfolio-card--bordered animfolio-stagger__item">
+						<span class="animfolio-stat__number" data-animfolio-counter="2" data-animfolio-decimals="0"
+							data-animfolio-suffix="M+ $" data-animfolio-prefix="">2M+ $</span>
+						<span class="animfolio-stat__label">Revenue Generated for Clients</span>
+					</div>
+				</div>
+			</div><!-- .animfolio-inner -->
+		</section>
+		<section id="skills" class="animfolio-section animfolio-section--skills animfolio-section--align-center"
+			data-animfolio-section="skills">
+			<div class="animfolio-inner">
+				<div class="animfolio-section__header">
+					<h2 class="animfolio-section__title">Skills &amp; Expertise</h2>
+				</div>
+				<div class="animfolio-skills animfolio-skills--bars" data-animfolio-animate="fade-up">
+
+					<!-- Progress Bars -->
+					<div class="animfolio-grid animfolio-grid--2 animfolio-stagger" data-animfolio-stagger="0.1">
+						<div class="animfolio-skills__category animfolio-stagger__item">
+							<h3 class="animfolio-skills__category-title">Web Development</h3>
+							<div class="animfolio-skills__list">
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>React.js / Next.js</span>
+										<span class="animfolio-skills__value">97%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 97%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Angular / TypeScript</span>
+										<span class="animfolio-skills__value">95%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 95%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>JavaScript / HTML5 / CSS3</span>
+										<span class="animfolio-skills__value">96%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 96%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>PHP / Laravel</span>
+										<span class="animfolio-skills__value">98%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 98%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>WordPress / E-commerce</span>
+										<span class="animfolio-skills__value">96%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 96%"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="animfolio-skills__category animfolio-stagger__item">
+							<h3 class="animfolio-skills__category-title">Mobile Development</h3>
+							<div class="animfolio-skills__list">
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>React Native</span>
+										<span class="animfolio-skills__value">95%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 95%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Flutter / Dart</span>
+										<span class="animfolio-skills__value">98%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 98%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Swift</span>
+										<span class="animfolio-skills__value">92%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 92%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Kotlin / Android</span>
+										<span class="animfolio-skills__value">99%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 99%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Firebase Integration</span>
+										<span class="animfolio-skills__value">94%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 94%"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="animfolio-skills__category animfolio-stagger__item">
+							<h3 class="animfolio-skills__category-title">Desktop Development</h3>
+							<div class="animfolio-skills__list">
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>C# / .NET</span>
+										<span class="animfolio-skills__value">99%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 99%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Blazor / MudBlazor</span>
+										<span class="animfolio-skills__value">89%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 89%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>C++</span>
+										<span class="animfolio-skills__value">99%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 99%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Windows API Integration</span>
+										<span class="animfolio-skills__value">92%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 92%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>SQLite</span>
+										<span class="animfolio-skills__value">98%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 98%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>WPF Controls & Data Binding</span>
+										<span class="animfolio-skills__value">85%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 85%"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="animfolio-skills__category animfolio-stagger__item">
+							<h3 class="animfolio-skills__category-title">Backend & Cloud Engineering</h3>
+							<div class="animfolio-skills__list">
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Node.js / Express.js / NestJS</span>
+										<span class="animfolio-skills__value">96%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 96%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Python / Django / Flask</span>
+										<span class="animfolio-skills__value">93%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 93%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Laravel</span>
+										<span class="animfolio-skills__value">96%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 96%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>MySQL</span>
+										<span class="animfolio-skills__value">99%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 99%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>AWS / Docker / CI/CD</span>
+										<span class="animfolio-skills__value">91%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 91%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>REST API / System Integration</span>
+										<span class="animfolio-skills__value">98%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 98%"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="animfolio-skills__category animfolio-stagger__item">
+							<h3 class="animfolio-skills__category-title">AI Engineering</h3>
+							<div class="animfolio-skills__list">
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Python for AI Applications</span>
+										<span class="animfolio-skills__value">92%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 92%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>LLM API Integration</span>
+										<span class="animfolio-skills__value">92%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 92%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>AI Model Integration</span>
+										<span class="animfolio-skills__value">89%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 89%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Natural Language Processing</span>
+										<span class="animfolio-skills__value">82%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 82%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Data Annotation & AI Training</span>
+										<span class="animfolio-skills__value">94%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 94%"></div>
+									</div>
+								</div>
+								<div class="animfolio-skills__item">
+									<div class="animfolio-skills__label">
+										<span>Model Evaluation & Response Assessment</span>
+										<span class="animfolio-skills__value">81%</span>
+									</div>
+									<div class="animfolio-skills__bar">
+										<div class="animfolio-skills__bar-fill" style="width: 81%"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+
+				</div>
+			</div><!-- .animfolio-inner -->
+		</section>
+		<section id="contact" class="animfolio-section animfolio-section--contact animfolio-section--align-center"
+			data-animfolio-section="contact">
+			<div class="animfolio-inner">
+				<div class="animfolio-section__header">
+					<h2 class="animfolio-section__title">Contact</h2>
+				</div>
+				<div class="animfolio-contact" data-animfolio-animate="fade-up">
+
+					<p class="animfolio-contact__heading">Let's build something that grows your business</p>
+					<p class="animfolio-contact__description">Have a project in mind or just want to talk through an
+						idea? Tell me about your goals, timeline, and budget — I respond to every inquiry within one
+						business day and offer a free 30-minute discovery call to scope the work.</p>
+
+					<form class="animfolio-form" novalidate="">
+							<div class="animfolio-form__group">
+								<label class="animfolio-form__label" for="animfolio-name">Name</label>
+								<input type="text" name="name" id="animfolio-name" class="animfolio-form__input"
+									required="" aria-required="true">
+								<span class="animfolio-form__error">Name is required.</span>
+							</div>
+							<div class="animfolio-form__group">
+								<label class="animfolio-form__label" for="animfolio-email">Email</label>
+								<input type="email" name="email" id="animfolio-email" class="animfolio-form__input"
+									required="" aria-required="true">
+								<span class="animfolio-form__error">Valid email is required.</span>
+							</div>
+							<div class="animfolio-form__group">
+								<label class="animfolio-form__label" for="animfolio-message">Message</label>
+								<textarea name="message" id="animfolio-message" class="animfolio-form__textarea"
+									rows="5" required="" aria-required="true"></textarea>
+								<span class="animfolio-form__error">Message is required.</span>
+							</div>
+							<div class="animfolio-form__honeypot">
+								<input type="text" name="animfolio_hp" tabindex="-1" autocomplete="off">
+							</div>
+							<input type="hidden" name="animfolio_ts" value="">
+							<input type="hidden" name="animfolio_js" value="">
+							<div class="animfolio-form__success">Thank you! I'll get back to you soon.</div>
+							<button type="submit"
+								class="animfolio-button animfolio-button--primary animfolio-form__submit">
+								Send Message </button>
+						</form>
+
+				</div>
+			</div><!-- .animfolio-inner -->
+		</section><button class="animfolio-back-to-top" aria-label="Back to top"><svg width="20" height="20"
+				viewBox="0 0 20 20" fill="none">
+				<path d="M10 15V5M10 5L5 10M10 5L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+					stroke-linejoin="round"></path>
+			</svg></button>
+		<div class="animfolio-progress">
+			<div class="animfolio-progress__bar"></div>
+		</div>
+	</div>
+
+
+	<script>
+		var animfolioSettings = {"animationIntensity": "medium", "respectReducedMotion": "1", "colorScheme": "light", "smoothScroll": "1", "scrollBehavior": "smooth", "customCursor": "", "backToTop": "1", "progressBar": "1", "darkModeToggle": "1", "debugMode": ""};
+		//# sourceURL=animfolio-engine-js-extra
+	</script>
+	<script src="./assets/js/wp-shim.js"></script>
+	<script src="./assets/js/animfolio-engine.js"></script>
+	<script src="./assets/js/modules/scroll-trigger.js"></script>
+	<script src="./assets/js/modules/typed-text.js"></script>
+	<script src="./assets/js/modules/counter.js"></script>
+	<script src="./assets/js/modules/timeline-draw.js"></script>
+	<script src="./assets/js/modules/stagger.js"></script>
+	<script src="./assets/js/modules/parallax.js"></script>
+	<script src="./assets/js/modules/progress-bar.js"></script>
+	<script src="./assets/js/modules/smooth-scroll.js"></script>
+	<script src="./assets/js/modules/theme-toggle.js"></script>
+	<script src="./assets/js/vendor/qrcode-generator.min.js"></script>
+	<script src="./assets/js/animfolio-qr.js"></script>
+	<script src="./assets/js/animfolio-lightbox.js"></script>
+	<script src="./assets/js/animfolio-casestudy.js"></script>
+	<script src="./assets/js/format.js"></script>
+	<script src="./assets/js/animfolio-contact-static.js"></script>
+</body>
+
+</html>
